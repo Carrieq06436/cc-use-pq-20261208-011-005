@@ -11,6 +11,7 @@ import {shell} from '../web/shell.js';
 
 function send(response,status,type,body,headers={}) {
   const bytes = Buffer.from(body);
+  response.__harvestBytes = bytes.length;
   response.writeHead(status,{
     'Content-Type':type,'Content-Length':bytes.length,'X-Content-Type-Options':'nosniff',
     'Cache-Control':'no-store',...headers,
@@ -68,9 +69,9 @@ function sendAsset(request,response,asset) {
   });
 }
 
-export async function startMarket(directory,{port=0, extra=0, archive, persist} = {}) {
+export async function startMarket(directory,{port=0, extra=0, archive, persist, flour=false} = {}) {
   const manifest = JSON.parse(await readFile(join(directory,'manifest.json'),'utf8'));
-  const catalog = catalogueWithExtra(extra);
+  const catalog = catalogueWithExtra(extra,{flour:flour === true});
   const ledger = await openLedger(catalog,{file:archive,persist});
   const staticFiles = await assets(directory,manifest);
   const requests = [];
@@ -114,7 +115,7 @@ export async function startMarket(directory,{port=0, extra=0, archive, persist} 
     const url = new URL(request.url,'http://127.0.0.1');
     response.once('finish',() => {
       requests.push({method:request.method,path:url.pathname,status:response.statusCode,
-        bytes:Number(response.getHeader('Content-Length') ?? 0)});
+        bytes:Number(response.__harvestBytes ?? 0)});
     });
     try {
       if (request.method === 'GET') await get(request,response,url);

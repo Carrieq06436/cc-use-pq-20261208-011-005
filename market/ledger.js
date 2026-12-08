@@ -120,10 +120,14 @@ export async function openLedger(catalog,{file, persist} = {}) {
       return pricePickup(catalog,inventory,input);
     },
     inspect(sku) {
-      const {name,unit,description,life,min,sku:key,band} = catalog.get(sku);
-      return {sku:key,name,unit,band,description,life,min,lots:catalog.lots(sku).map(lot => ({
-        id:lot.id, quantity:inventory.get(lot.id), expiry:lot.expiry, ready:lot.ready,
-      }))};
+      const product = catalog.get(sku);
+      const {name,unit,description,life,min,sku:key,band} = product;
+      return {sku:key,name,unit,band,description,life,min,
+        specs:Array.isArray(product.specs) ? structuredClone(product.specs) : null,
+        lots:catalog.lots(sku).map(lot => ({
+          id:lot.id, quantity:inventory.get(lot.id), expiry:lot.expiry, ready:lot.ready,
+          window:lot.window ?? lot.expiry, mix:lot.mix === true,
+        }))};
     },
     state() {
       return {orders:orders.size};

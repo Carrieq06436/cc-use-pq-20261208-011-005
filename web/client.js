@@ -13,6 +13,23 @@ export function action(text,handler,attrs={}) {
   return button;
 }
 
+/** 箱规编辑/结果时间点：既写 Performance 标记，也追加供验收脚本配对的样本。 */
+export function recordCaseEdit() {
+  try { performance.mark('case-edit-start'); } catch { /* 忽略标记限制 */ }
+  try {
+    const log = globalThis.caseTimings ?? (globalThis.caseTimings = []);
+    log.push({kind:'edit',t:performance.now()});
+  } catch { /* 量测不可用不影响业务 */ }
+}
+
+export function recordCaseResult() {
+  try { performance.mark('case-result'); } catch { /* 忽略标记限制 */ }
+  try {
+    const log = globalThis.caseTimings ?? (globalThis.caseTimings = []);
+    log.push({kind:'result',t:performance.now()});
+  } catch { /* 量测不可用不影响业务 */ }
+}
+
 export function labelled(label,input) {
   const wrap = element('label',label);
   wrap.append(input);

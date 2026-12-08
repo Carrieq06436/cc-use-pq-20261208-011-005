@@ -12,7 +12,7 @@ async function main() {
     await measure(resolve(directory === 'release' ? 'reports' : directory));
   } else if (action === 'serve') {
     const archive = process.env.HARVEST_ARCHIVE ?? 'orders.json';
-    const server = await startMarket(resolve(directory),{port:Number(process.env.PORT ?? 4173),archive});
+    const server = await startMarket(resolve(directory),{port:Number(process.env.PORT ?? 4173),archive,flour:true});
     console.log('农品订货台 '+server.url);
     for (const signal of ['SIGTERM','SIGINT']) process.once(signal,() => {void server.close();});
   } else {

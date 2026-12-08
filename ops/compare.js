@@ -50,11 +50,16 @@ export function compareProfiles(manifests,profiles) {
     const before = base.metrics;
     const after = candidate.metrics;
     const traffic = checkTraffic(base,candidate);
+    // 面粉箱/袋拼箱场景的真实业务请求序列与字节也必须在两种发布间完全一致。
+    let flourTraffic = null;
+    if (base.flour && candidate.flour) {
+      flourTraffic = checkTraffic(base.flour,candidate.flour);
+    }
     if (after.firstViewBytes >= before.firstViewBytes) {
       throw new Error('拆包没有减少实际首屏传输：'+workload);
     }
     output.push({
-      workload,traffic,savedBytes:before.firstViewBytes-after.firstViewBytes,
+      workload,traffic,flourTraffic,savedBytes:before.firstViewBytes-after.firstViewBytes,
       browseDifference:after.firstViewMs-before.firstViewMs,
       detailDifference:after.detailLatency-before.detailLatency,
       cartDifference:after.quoteReady-before.quoteReady,

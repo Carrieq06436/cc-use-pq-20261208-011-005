@@ -37,7 +37,18 @@ function render(records) {
     add.setAttribute('aria-label','加入采购单：'+product.name);
     const controls = element('div','',{class:'row'});
     controls.append(detail,add);
-    card.append(grade,element('h2',product.name),element('p',currency,{class:'price'}),controls);
+    const pieces = [grade,element('h2',product.name),element('p',currency,{class:'price'})];
+    if (Array.isArray(product.specs) && product.specs.length) {
+      const hint = element('p','',{class:'spec-hint'});
+      for (const spec of product.specs) {
+        const text = spec.label+' · '+money(spec.price)+' / '+spec.unit+
+          (spec.size ? '（'+spec.size+' '+product.unit+'/箱）' : '');
+        hint.append(element('span',text,{class:'spec-chip'}));
+      }
+      pieces.push(hint);
+    }
+    pieces.push(controls);
+    card.append(...pieces);
     cards.append(card);
   }
   list.replaceChildren(cards);

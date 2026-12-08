@@ -39,13 +39,18 @@ export function cleanPickup(input) {
     400, 'INVALID_INPUT', '需选择一至十二种商品');
   const seen = new Set();
   const lines = input.lines.map(line => {
-    exactKeys(line, ['sku','quantity'], '商品');
+    exactKeys(line, ['sku','quantity','spec'], '商品');
     const sku = identity(line.sku, '商品编号');
-    demand(!seen.has(sku), 400, 'INVALID_INPUT', '一个商品只能出现一次');
-    seen.add(sku);
-    return {sku, quantity:integer(line.quantity, 1, 300, '数量')};
+    const spec = line.spec === undefined || line.spec === null ? null : identity(line.spec, '订购规格');
+    // 同一商品的不同规格（如按袋/按箱）允许同时出现在一张单上；
+    // 同一规格仍只能出现一次，旧版无 spec 的请求按默认规格去重。
+    const key = sku + '::' + (spec ?? '@default');
+    demand(!seen.has(key), 400, 'INVALID_INPUT', '同一商品的同一规格只能出现一次');
+    seen.add(key);
+    return spec ? {sku, spec, quantity:integer(line.quantity, 1, 300, '数量')}
+      : {sku, quantity:integer(line.quantity, 1, 300, '数量')};
   });
-  lines.sort((a,b) => a.sku.localeCompare(b.sku));
+  lines.sort((a,b) => a.sku.localeCompare(b.sku) || (a.spec ?? '').localeCompare(b.spec ?? ''));
   return {destination, day, lines};
 }
 

@@ -1,0 +1,2671 @@
+{
+  "manifests": [
+    {
+      "entry": "storefront-e5fb1485.js",
+      "style": "store-1cf88e22bd8f11a9.css",
+      "id": "ae779dbc83e3a5a8b1c4313786ba9fdf5e2fde198a011ee52f00bc5487a03c30",
+      "mode": "full",
+      "assets": {
+        "store-1cf88e22bd8f11a9.css": {
+          "bytes": 4887,
+          "gzip": 1734,
+          "brotli": 1445,
+          "type": "text/css; charset=utf-8"
+        },
+        "storefront-e5fb1485.js": {
+          "bytes": 36422,
+          "gzip": 10920,
+          "brotli": 9284,
+          "type": "text/javascript; charset=utf-8",
+          "imports": [],
+          "dynamic": [],
+          "feature": [
+            "batches.js",
+            "cart.js",
+            "caseplan.js",
+            "client.js",
+            "contract.js",
+            "packing.js",
+            "picking.js",
+            "purchase.js",
+            "storefront.js"
+          ]
+        }
+      },
+      "initial": [
+        "storefront-e5fb1485.js"
+      ],
+      "initialGzip": 10920,
+      "featureGzip": 10920
+    },
+    {
+      "entry": "storefront-c95299e5.js",
+      "style": "store-1cf88e22bd8f11a9.css",
+      "id": "36d7a0a68f8c71136442728fd9d76357fba5c8c99e3e192a9725b80188366a09",
+      "mode": "split",
+      "assets": {
+        "store-1cf88e22bd8f11a9.css": {
+          "bytes": 4887,
+          "gzip": 1734,
+          "brotli": 1445,
+          "type": "text/css; charset=utf-8"
+        },
+        "storefront-c95299e5.js": {
+          "bytes": 10011,
+          "gzip": 3729,
+          "brotli": 3099,
+          "type": "text/javascript; charset=utf-8",
+          "imports": [],
+          "dynamic": [
+            "batches-5433eaea.js",
+            "purchase-571b4282.js"
+          ],
+          "feature": [
+            "cart.js",
+            "client.js",
+            "contract.js",
+            "storefront.js"
+          ]
+        },
+        "batches-5433eaea.js": {
+          "bytes": 3152,
+          "gzip": 1421,
+          "brotli": 1152,
+          "type": "text/javascript; charset=utf-8",
+          "imports": [
+            "storefront-c95299e5.js"
+          ],
+          "dynamic": [
+            "packing-704e4051.js"
+          ],
+          "feature": [
+            "batches.js"
+          ]
+        },
+        "purchase-571b4282.js": {
+          "bytes": 10895,
+          "gzip": 3787,
+          "brotli": 3088,
+          "type": "text/javascript; charset=utf-8",
+          "imports": [
+            "storefront-c95299e5.js",
+            "caseplan-b4e10c99.js"
+          ],
+          "dynamic": [],
+          "feature": [
+            "purchase.js"
+          ]
+        },
+        "packing-704e4051.js": {
+          "bytes": 5831,
+          "gzip": 2478,
+          "brotli": 1985,
+          "type": "text/javascript; charset=utf-8",
+          "imports": [
+            "storefront-c95299e5.js",
+            "caseplan-b4e10c99.js"
+          ],
+          "dynamic": [],
+          "feature": [
+            "packing.js"
+          ]
+        },
+        "caseplan-b4e10c99.js": {
+          "bytes": 5664,
+          "gzip": 2365,
+          "brotli": 1947,
+          "type": "text/javascript; charset=utf-8",
+          "imports": [
+            "storefront-c95299e5.js"
+          ],
+          "dynamic": [
+            "picking-0fe8c5b8.js"
+          ],
+          "feature": [
+            "caseplan.js"
+          ]
+        },
+        "picking-0fe8c5b8.js": {
+          "bytes": 1572,
+          "gzip": 979,
+          "brotli": 759,
+          "type": "text/javascript; charset=utf-8",
+          "imports": [
+            "storefront-c95299e5.js"
+          ],
+          "dynamic": [],
+          "feature": [
+            "picking.js"
+          ]
+        }
+      },
+      "initial": [
+        "storefront-c95299e5.js"
+      ],
+      "initialGzip": 3729,
+      "featureGzip": 14759
+    }
+  ],
+  "profiles": [
+    {
+      "workload": "desk",
+      "cards": 6,
+      "mode": "full",
+      "browser": "141.0.7390.37",
+      "commitMs": 375.50041699999997,
+      "metrics": {
+        "firstViewMs": 97.40000000223517,
+        "navigation": 1558,
+        "firstViewBytes": 14156,
+        "startupJavaScript": [
+          "storefront-e5fb1485.js"
+        ],
+        "assetRequests": [
+          {
+            "path": "/assets/store-1cf88e22bd8f11a9.css",
+            "start": 26.800000000745058,
+            "duration": 28.5,
+            "network": 1745,
+            "encoded": 1445,
+            "decoded": 4887
+          },
+          {
+            "path": "/assets/storefront-e5fb1485.js",
+            "start": 27,
+            "duration": 42.900000002235174,
+            "network": 9584,
+            "encoded": 9284,
+            "decoded": 36422
+          }
+        ],
+        "detailLatency": 29.899999998509884,
+        "quoteReady": 1.300000000745058,
+        "longTasks": [],
+        "blocking": 0
+      },
+      "phases": [
+        {
+          "label": "catalogue",
+          "ms": 97.40000000223517,
+          "start": 0,
+          "finish": 97.40000000223517,
+          "transferred": 12598,
+          "scripts": [
+            {
+              "name": "storefront-e5fb1485.js",
+              "network": 9584
+            }
+          ],
+          "tasks": []
+        },
+        {
+          "label": "batch",
+          "ms": 29.899999998509884,
+          "start": 143.40000000223517,
+          "finish": 173.30000000074506,
+          "transferred": 683,
+          "scripts": [],
+          "tasks": []
+        },
+        {
+          "label": "cart",
+          "ms": 1.300000000745058,
+          "start": 315.69999999925494,
+          "finish": 317,
+          "transferred": 1546,
+          "scripts": [],
+          "tasks": []
+        },
+        {
+          "label": "quotation",
+          "ms": 29,
+          "start": 392.9000000022352,
+          "finish": 421.9000000022352,
+          "transferred": 866,
+          "scripts": [],
+          "tasks": []
+        },
+        {
+          "label": "commit",
+          "ms": 30.199999999254942,
+          "start": 492,
+          "finish": 522.1999999992549,
+          "transferred": 859,
+          "scripts": [],
+          "tasks": []
+        }
+      ],
+      "recovery": {
+        "path": "/api/order/req-a9511012-0d6e-4a1c-92b5-089fec115ccc",
+        "modal": 131.59999999776483,
+        "original": "已确认 · order-1展馆自提 · 11月16日确认编号 req-005c90ad-6be9-4cdd-8a20-7b1111749631展品数量确认批次与箱内组成真空甜糯玉米6 盒corn-early × 6（11月19日到期）商品小计¥156.00发运费用¥0.00合计¥156.00下载供货确认清单（含箱规与逐批扣用）",
+        "recovered": "已确认 · order-2展馆自提 · 11月16日确认编号 req-a9511012-0d6e-4a1c-92b5-089fec115ccc展品数量确认批次与箱内组成真空甜糯玉米6 盒corn-late × 6（11月24日到期）商品小计¥156.00发运费用¥0.00合计¥156.00下载供货确认清单（含箱规与逐批扣用）"
+      },
+      "api": [
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 669
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 239
+        },
+        {
+          "method": "GET",
+          "path": "/api/product/corn",
+          "status": 200,
+          "bytes": 383
+        },
+        {
+          "method": "GET",
+          "path": "/api/delivery",
+          "status": 200,
+          "bytes": 277
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 669
+        },
+        {
+          "method": "POST",
+          "path": "/api/quote",
+          "status": 200,
+          "bytes": 566
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 669
+        },
+        {
+          "method": "GET",
+          "path": "/api/product/corn",
+          "status": 200,
+          "bytes": 383
+        },
+        {
+          "method": "GET",
+          "path": "/api/delivery",
+          "status": 200,
+          "bytes": 277
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 669
+        },
+        {
+          "method": "POST",
+          "path": "/api/quote",
+          "status": 200,
+          "bytes": 566
+        },
+        {
+          "method": "POST",
+          "path": "/api/orders",
+          "status": 201,
+          "bytes": 559
+        },
+        {
+          "method": "POST",
+          "path": "/api/orders",
+          "status": 409,
+          "bytes": 662
+        },
+        {
+          "method": "POST",
+          "path": "/api/quote",
+          "status": 200,
+          "bytes": 564
+        },
+        {
+          "method": "POST",
+          "path": "/api/orders",
+          "status": 201,
+          "bytes": 558
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 669
+        },
+        {
+          "method": "GET",
+          "path": "/api/delivery",
+          "status": 200,
+          "bytes": 277
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 669
+        },
+        {
+          "method": "GET",
+          "path": "/api/order/req-a9511012-0d6e-4a1c-92b5-089fec115ccc",
+          "status": 200,
+          "bytes": 541
+        },
+        {
+          "method": "GET",
+          "path": "/api/packing/req-a9511012-0d6e-4a1c-92b5-089fec115ccc",
+          "status": 200,
+          "bytes": 469
+        }
+      ],
+      "flour": {
+        "workload": "desk",
+        "cards": 7,
+        "browser": "141.0.7390.37",
+        "caseEditMs": 59.900000002235174,
+        "packingCaseMs": 33.399999998509884,
+        "purchaseCaseSamples": [
+          66,
+          59.9
+        ],
+        "packingCaseSamples": [
+          33.4
+        ],
+        "viewerTransmission": {
+          "entry": {
+            "path": "/assets/storefront-e5fb1485.js",
+            "name": "storefront-e5fb1485.js",
+            "network": 9584,
+            "decoded": 36422,
+            "start": 27.199999999254942,
+            "duration": 42.5,
+            "feature": [
+              "batches.js",
+              "cart.js",
+              "caseplan.js",
+              "client.js",
+              "contract.js",
+              "packing.js",
+              "picking.js",
+              "purchase.js",
+              "storefront.js"
+            ]
+          },
+          "batchDetail": {
+            "chunk": null,
+            "api": {
+              "calls": 1,
+              "network": 1164,
+              "decoded": 864
+            },
+            "latencyMs": 28.100000001490116
+          },
+          "packingEditor": {
+            "chunk": null,
+            "sharedChunk": null,
+            "api": {
+              "calls": 2,
+              "network": 2419,
+              "decoded": 1819
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            }
+          },
+          "pickingDetail": {
+            "chunk": null
+          },
+          "purchaseModal": {
+            "chunk": null,
+            "sharedChunk": null,
+            "catalogApi": {
+              "calls": 1,
+              "network": 1242,
+              "decoded": 942
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            },
+            "quoteApi": {
+              "calls": 2,
+              "network": 2419,
+              "decoded": 1819
+            },
+            "ordersApi": {
+              "calls": 0,
+              "network": 0,
+              "decoded": 0
+            },
+            "openMs": null
+          },
+          "packingDownload": {
+            "calls": 0,
+            "network": 0
+          }
+        },
+        "buyerTransmission": {
+          "entry": {
+            "path": "/assets/storefront-e5fb1485.js",
+            "name": "storefront-e5fb1485.js",
+            "network": 9584,
+            "decoded": 36422,
+            "start": 27.400000002235174,
+            "duration": 41.79999999701977,
+            "feature": [
+              "batches.js",
+              "cart.js",
+              "caseplan.js",
+              "client.js",
+              "contract.js",
+              "packing.js",
+              "picking.js",
+              "purchase.js",
+              "storefront.js"
+            ]
+          },
+          "batchDetail": {
+            "chunk": null,
+            "api": {
+              "calls": 0,
+              "network": 0,
+              "decoded": 0
+            },
+            "latencyMs": null
+          },
+          "packingEditor": {
+            "chunk": null,
+            "sharedChunk": null,
+            "api": {
+              "calls": 2,
+              "network": 2922,
+              "decoded": 2322
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            }
+          },
+          "pickingDetail": {
+            "chunk": null
+          },
+          "purchaseModal": {
+            "chunk": null,
+            "sharedChunk": null,
+            "catalogApi": {
+              "calls": 2,
+              "network": 2484,
+              "decoded": 1884
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            },
+            "quoteApi": {
+              "calls": 2,
+              "network": 2922,
+              "decoded": 2322
+            },
+            "ordersApi": {
+              "calls": 2,
+              "network": 2247,
+              "decoded": 1647
+            },
+            "openMs": 5.399999998509884
+          },
+          "packingDownload": {
+            "calls": 0,
+            "network": 0
+          }
+        },
+        "catalogOnly": {
+          "paths": [
+            "/assets/store-1cf88e22bd8f11a9.css",
+            "/assets/storefront-e5fb1485.js"
+          ],
+          "packingLoaded": false,
+          "pickingLoaded": false,
+          "productCalls": 0
+        },
+        "stock": [
+          [
+            "flour-whole",
+            0
+          ],
+          [
+            "flour-scatter-a",
+            0
+          ],
+          [
+            "flour-scatter-b",
+            0
+          ],
+          [
+            "flour-nomix",
+            7
+          ],
+          [
+            "flour-window",
+            6
+          ]
+        ],
+        "api": [
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 942
+          },
+          {
+            "method": "GET",
+            "path": "/api/product/flour",
+            "status": 200,
+            "bytes": 864
+          },
+          {
+            "method": "GET",
+            "path": "/api/delivery",
+            "status": 200,
+            "bytes": 277
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 1285
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 534
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 942
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 942
+          },
+          {
+            "method": "GET",
+            "path": "/api/delivery",
+            "status": 200,
+            "bytes": 277
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 942
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 1285
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 942
+          },
+          {
+            "method": "GET",
+            "path": "/api/delivery",
+            "status": 200,
+            "bytes": 277
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 942
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 642
+          },
+          {
+            "method": "POST",
+            "path": "/api/orders",
+            "status": 201,
+            "bytes": 620
+          },
+          {
+            "method": "POST",
+            "path": "/api/orders",
+            "status": 409,
+            "bytes": 632
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 1037
+          },
+          {
+            "method": "POST",
+            "path": "/api/orders",
+            "status": 201,
+            "bytes": 1015
+          },
+          {
+            "method": "GET",
+            "path": "/api/packing/req-0b9181fc-5f99-4a4c-adc0-c067530020be",
+            "status": 200,
+            "bytes": 1223
+          }
+        ],
+        "evidence": {
+          "packingComposition": "箱规可履约河套雪麦面粉 · 整箱订购箱规 20 袋/箱 · 请求 3 箱 · 可履约 3 箱（同批 2 箱 · 拼箱 1 箱）箱号配箱方式售卖时限箱内批次与袋数1拼箱11月25日flour-scatter-a × 12 袋（11月25日到期）；flour-scatter-b × 8 袋（11月25日到期）2同批整箱12月3日flour-whole × 20 袋（12月3日到期）3同批整箱12月3日flour-whole × 20 袋（12月3日到期）真实扣用：flour-scatter-a × 12 袋，flour-scatter-b × 8 袋，flour-whole × 40 袋查看拣货明细商品小计发运费用合计¥948.00¥0.00¥948.00",
+          "overflow": "当前箱规暂无法履约河套雪麦面粉：符合发运日及保质期的库存不足最多可成 3 箱（同批 2 · 拼箱 1）商品小计发运费用合计¥0.00¥0.00¥0.00",
+          "changeNotice": "报价条件已变化，请重新核算：· 河套雪麦面粉（箱）：原报价 3 箱，批次变化后仅可成 2 箱，需调整箱数或规格",
+          "receipt": "已确认 · order-2展馆自提 · 11月16日确认编号 req-0b9181fc-5f99-4a4c-adc0-c067530020be展品数量确认批次与箱内组成河套雪麦面粉2 箱（箱规 20 袋/箱）箱规 20 袋/箱 · 请求 2 箱 · 可履约 2 箱（同批 2 箱 · 拼箱 0 箱）箱号配箱方式售卖时限箱内批次与袋数1同批整箱12月3日flour-whole × 20 袋（12月3日到期）2同批整箱12月3日flour-whole × 20 袋（12月3日到期）真实扣用：flour-whole × 40 袋查看拣货明细商品小计¥632.00发运费用¥0.00合计¥632.00下载供货确认清单（含箱规与逐批扣用）",
+          "csvHasCaseSpec": true
+        },
+        "observed": "同批整箱、拼箱与无法成箱库存均可见；另一买手先取零散袋后旧箱报价 409，重报 2 箱同批并确认下载，袋数无重复扣用"
+      },
+      "observed": "公开目录、旧报价409、晚批次重新确认与找回单据均正确；面粉箱袋拼箱场景与实测传输齐备"
+    },
+    {
+      "workload": "slow-mobile",
+      "cards": 106,
+      "mode": "full",
+      "browser": "141.0.7390.37",
+      "commitMs": 894.9997079999994,
+      "metrics": {
+        "firstViewMs": 682.1999999992549,
+        "navigation": 1558,
+        "firstViewBytes": 26637,
+        "startupJavaScript": [
+          "storefront-e5fb1485.js"
+        ],
+        "assetRequests": [
+          {
+            "path": "/assets/store-1cf88e22bd8f11a9.css",
+            "start": 150.5,
+            "duration": 164.30000000074506,
+            "network": 1745,
+            "encoded": 1445,
+            "decoded": 4887
+          },
+          {
+            "path": "/assets/storefront-e5fb1485.js",
+            "start": 151.39999999850988,
+            "duration": 252.90000000223517,
+            "network": 9584,
+            "encoded": 9284,
+            "decoded": 36422
+          }
+        ],
+        "detailLatency": 157.40000000223517,
+        "quoteReady": 6.099999997764826,
+        "longTasks": [],
+        "blocking": 0
+      },
+      "phases": [
+        {
+          "label": "catalogue",
+          "ms": 682.1999999992549,
+          "start": 0,
+          "finish": 682.1999999992549,
+          "transferred": 25079,
+          "scripts": [
+            {
+              "name": "storefront-e5fb1485.js",
+              "network": 9584
+            }
+          ],
+          "tasks": []
+        },
+        {
+          "label": "batch",
+          "ms": 157.40000000223517,
+          "start": 750.5999999977648,
+          "finish": 908,
+          "transferred": 683,
+          "scripts": [],
+          "tasks": []
+        },
+        {
+          "label": "cart",
+          "ms": 6.099999997764826,
+          "start": 1062,
+          "finish": 1068.0999999977648,
+          "transferred": 0,
+          "scripts": [],
+          "tasks": []
+        },
+        {
+          "label": "quotation",
+          "ms": 159.69999999925494,
+          "start": 1344.5,
+          "finish": 1504.199999999255,
+          "transferred": 866,
+          "scripts": [],
+          "tasks": []
+        },
+        {
+          "label": "commit",
+          "ms": 150.60000000149012,
+          "start": 1577.3999999985099,
+          "finish": 1728,
+          "transferred": 859,
+          "scripts": [],
+          "tasks": []
+        }
+      ],
+      "recovery": {
+        "path": "/api/order/req-cff70884-e2e0-49ff-967f-047f9acc6d49",
+        "modal": 732.3999999985099,
+        "original": "已确认 · order-1展馆自提 · 11月16日确认编号 req-07742941-3e72-4e5c-b27c-85a97efa4a2c展品数量确认批次与箱内组成真空甜糯玉米6 盒corn-early × 6（11月19日到期）商品小计¥156.00发运费用¥0.00合计¥156.00下载供货确认清单（含箱规与逐批扣用）",
+        "recovered": "已确认 · order-2展馆自提 · 11月16日确认编号 req-cff70884-e2e0-49ff-967f-047f9acc6d49展品数量确认批次与箱内组成真空甜糯玉米6 盒corn-late × 6（11月24日到期）商品小计¥156.00发运费用¥0.00合计¥156.00下载供货确认清单（含箱规与逐批扣用）"
+      },
+      "api": [
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 13150
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 4457
+        },
+        {
+          "method": "GET",
+          "path": "/api/product/corn",
+          "status": 200,
+          "bytes": 383
+        },
+        {
+          "method": "GET",
+          "path": "/api/delivery",
+          "status": 200,
+          "bytes": 277
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 13150
+        },
+        {
+          "method": "POST",
+          "path": "/api/quote",
+          "status": 200,
+          "bytes": 566
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 13150
+        },
+        {
+          "method": "GET",
+          "path": "/api/product/corn",
+          "status": 200,
+          "bytes": 383
+        },
+        {
+          "method": "GET",
+          "path": "/api/delivery",
+          "status": 200,
+          "bytes": 277
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 13150
+        },
+        {
+          "method": "POST",
+          "path": "/api/quote",
+          "status": 200,
+          "bytes": 566
+        },
+        {
+          "method": "POST",
+          "path": "/api/orders",
+          "status": 201,
+          "bytes": 559
+        },
+        {
+          "method": "POST",
+          "path": "/api/orders",
+          "status": 409,
+          "bytes": 662
+        },
+        {
+          "method": "POST",
+          "path": "/api/quote",
+          "status": 200,
+          "bytes": 564
+        },
+        {
+          "method": "POST",
+          "path": "/api/orders",
+          "status": 201,
+          "bytes": 558
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 13150
+        },
+        {
+          "method": "GET",
+          "path": "/api/delivery",
+          "status": 200,
+          "bytes": 277
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 13150
+        },
+        {
+          "method": "GET",
+          "path": "/api/order/req-cff70884-e2e0-49ff-967f-047f9acc6d49",
+          "status": 200,
+          "bytes": 541
+        },
+        {
+          "method": "GET",
+          "path": "/api/packing/req-cff70884-e2e0-49ff-967f-047f9acc6d49",
+          "status": 200,
+          "bytes": 469
+        }
+      ],
+      "flour": {
+        "workload": "slow-mobile",
+        "cards": 107,
+        "browser": "141.0.7390.37",
+        "caseEditMs": 208.30000000074506,
+        "packingCaseMs": 175.40000000223517,
+        "purchaseCaseSamples": [
+          234.8,
+          208.3
+        ],
+        "packingCaseSamples": [
+          175.4
+        ],
+        "viewerTransmission": {
+          "entry": {
+            "path": "/assets/storefront-e5fb1485.js",
+            "name": "storefront-e5fb1485.js",
+            "network": 9584,
+            "decoded": 36422,
+            "start": 152.69999999925494,
+            "duration": 251.90000000223517,
+            "feature": [
+              "batches.js",
+              "cart.js",
+              "caseplan.js",
+              "client.js",
+              "contract.js",
+              "packing.js",
+              "picking.js",
+              "purchase.js",
+              "storefront.js"
+            ]
+          },
+          "batchDetail": {
+            "chunk": null,
+            "api": {
+              "calls": 1,
+              "network": 1164,
+              "decoded": 864
+            },
+            "latencyMs": 157.5
+          },
+          "packingEditor": {
+            "chunk": null,
+            "sharedChunk": null,
+            "api": {
+              "calls": 2,
+              "network": 2419,
+              "decoded": 1819
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            }
+          },
+          "pickingDetail": {
+            "chunk": null
+          },
+          "purchaseModal": {
+            "chunk": null,
+            "sharedChunk": null,
+            "catalogApi": {
+              "calls": 1,
+              "network": 13723,
+              "decoded": 13423
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            },
+            "quoteApi": {
+              "calls": 2,
+              "network": 2419,
+              "decoded": 1819
+            },
+            "ordersApi": {
+              "calls": 0,
+              "network": 0,
+              "decoded": 0
+            },
+            "openMs": null
+          },
+          "packingDownload": {
+            "calls": 0,
+            "network": 0
+          }
+        },
+        "buyerTransmission": {
+          "entry": {
+            "path": "/assets/storefront-e5fb1485.js",
+            "name": "storefront-e5fb1485.js",
+            "network": 9584,
+            "decoded": 36422,
+            "start": 152.5,
+            "duration": 252.5,
+            "feature": [
+              "batches.js",
+              "cart.js",
+              "caseplan.js",
+              "client.js",
+              "contract.js",
+              "packing.js",
+              "picking.js",
+              "purchase.js",
+              "storefront.js"
+            ]
+          },
+          "batchDetail": {
+            "chunk": null,
+            "api": {
+              "calls": 0,
+              "network": 0,
+              "decoded": 0
+            },
+            "latencyMs": null
+          },
+          "packingEditor": {
+            "chunk": null,
+            "sharedChunk": null,
+            "api": {
+              "calls": 2,
+              "network": 2922,
+              "decoded": 2322
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            }
+          },
+          "pickingDetail": {
+            "chunk": null
+          },
+          "purchaseModal": {
+            "chunk": null,
+            "sharedChunk": null,
+            "catalogApi": {
+              "calls": 2,
+              "network": 27446,
+              "decoded": 26846
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            },
+            "quoteApi": {
+              "calls": 2,
+              "network": 2922,
+              "decoded": 2322
+            },
+            "ordersApi": {
+              "calls": 2,
+              "network": 2247,
+              "decoded": 1647
+            },
+            "openMs": 23.199999999254942
+          },
+          "packingDownload": {
+            "calls": 0,
+            "network": 0
+          }
+        },
+        "catalogOnly": {
+          "paths": [
+            "/assets/store-1cf88e22bd8f11a9.css",
+            "/assets/storefront-e5fb1485.js"
+          ],
+          "packingLoaded": false,
+          "pickingLoaded": false,
+          "productCalls": 0
+        },
+        "stock": [
+          [
+            "flour-whole",
+            0
+          ],
+          [
+            "flour-scatter-a",
+            0
+          ],
+          [
+            "flour-scatter-b",
+            0
+          ],
+          [
+            "flour-nomix",
+            7
+          ],
+          [
+            "flour-window",
+            6
+          ]
+        ],
+        "api": [
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 13423
+          },
+          {
+            "method": "GET",
+            "path": "/api/product/flour",
+            "status": 200,
+            "bytes": 864
+          },
+          {
+            "method": "GET",
+            "path": "/api/delivery",
+            "status": 200,
+            "bytes": 277
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 1285
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 534
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 13423
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 13423
+          },
+          {
+            "method": "GET",
+            "path": "/api/delivery",
+            "status": 200,
+            "bytes": 277
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 13423
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 1285
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 13423
+          },
+          {
+            "method": "GET",
+            "path": "/api/delivery",
+            "status": 200,
+            "bytes": 277
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 13423
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 642
+          },
+          {
+            "method": "POST",
+            "path": "/api/orders",
+            "status": 201,
+            "bytes": 620
+          },
+          {
+            "method": "POST",
+            "path": "/api/orders",
+            "status": 409,
+            "bytes": 632
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 1037
+          },
+          {
+            "method": "POST",
+            "path": "/api/orders",
+            "status": 201,
+            "bytes": 1015
+          },
+          {
+            "method": "GET",
+            "path": "/api/packing/req-df8aad36-2291-4cee-9b8a-9374d097aeba",
+            "status": 200,
+            "bytes": 1223
+          }
+        ],
+        "evidence": {
+          "packingComposition": "箱规可履约河套雪麦面粉 · 整箱订购箱规 20 袋/箱 · 请求 3 箱 · 可履约 3 箱（同批 2 箱 · 拼箱 1 箱）箱号配箱方式售卖时限箱内批次与袋数1拼箱11月25日flour-scatter-a × 12 袋（11月25日到期）；flour-scatter-b × 8 袋（11月25日到期）2同批整箱12月3日flour-whole × 20 袋（12月3日到期）3同批整箱12月3日flour-whole × 20 袋（12月3日到期）真实扣用：flour-scatter-a × 12 袋，flour-scatter-b × 8 袋，flour-whole × 40 袋查看拣货明细商品小计发运费用合计¥948.00¥0.00¥948.00",
+          "overflow": "当前箱规暂无法履约河套雪麦面粉：符合发运日及保质期的库存不足最多可成 3 箱（同批 2 · 拼箱 1）商品小计发运费用合计¥0.00¥0.00¥0.00",
+          "changeNotice": "报价条件已变化，请重新核算：· 河套雪麦面粉（箱）：原报价 3 箱，批次变化后仅可成 2 箱，需调整箱数或规格",
+          "receipt": "已确认 · order-2展馆自提 · 11月16日确认编号 req-df8aad36-2291-4cee-9b8a-9374d097aeba展品数量确认批次与箱内组成河套雪麦面粉2 箱（箱规 20 袋/箱）箱规 20 袋/箱 · 请求 2 箱 · 可履约 2 箱（同批 2 箱 · 拼箱 0 箱）箱号配箱方式售卖时限箱内批次与袋数1同批整箱12月3日flour-whole × 20 袋（12月3日到期）2同批整箱12月3日flour-whole × 20 袋（12月3日到期）真实扣用：flour-whole × 40 袋查看拣货明细商品小计¥632.00发运费用¥0.00合计¥632.00下载供货确认清单（含箱规与逐批扣用）",
+          "csvHasCaseSpec": true
+        },
+        "observed": "同批整箱、拼箱与无法成箱库存均可见；另一买手先取零散袋后旧箱报价 409，重报 2 箱同批并确认下载，袋数无重复扣用"
+      },
+      "observed": "公开目录、旧报价409、晚批次重新确认与找回单据均正确；面粉箱袋拼箱场景与实测传输齐备"
+    },
+    {
+      "workload": "desk",
+      "cards": 6,
+      "mode": "split",
+      "browser": "141.0.7390.37",
+      "commitMs": 405.872292,
+      "metrics": {
+        "firstViewMs": 100.89999999850988,
+        "navigation": 1558,
+        "firstViewBytes": 7971,
+        "startupJavaScript": [
+          "storefront-c95299e5.js"
+        ],
+        "assetRequests": [
+          {
+            "path": "/assets/store-1cf88e22bd8f11a9.css",
+            "start": 28,
+            "duration": 31.199999999254942,
+            "network": 1745,
+            "encoded": 1445,
+            "decoded": 4887
+          },
+          {
+            "path": "/assets/storefront-c95299e5.js",
+            "start": 28.199999999254942,
+            "duration": 36.69999999925494,
+            "network": 3399,
+            "encoded": 3099,
+            "decoded": 10011
+          },
+          {
+            "path": "/assets/batches-5433eaea.js",
+            "start": 148.59999999776483,
+            "duration": 25.800000000745058,
+            "network": 1452,
+            "encoded": 1152,
+            "decoded": 3152
+          },
+          {
+            "path": "/assets/purchase-571b4282.js",
+            "start": 319,
+            "duration": 29.199999999254942,
+            "network": 3388,
+            "encoded": 3088,
+            "decoded": 10895
+          },
+          {
+            "path": "/assets/caseplan-b4e10c99.js",
+            "start": 349,
+            "duration": 25.800000000745058,
+            "network": 2247,
+            "encoded": 1947,
+            "decoded": 5664
+          }
+        ],
+        "detailLatency": 59.80000000074506,
+        "quoteReady": 58.5,
+        "longTasks": [],
+        "blocking": 0
+      },
+      "phases": [
+        {
+          "label": "catalogue",
+          "ms": 100.89999999850988,
+          "start": 0,
+          "finish": 100.89999999850988,
+          "transferred": 6413,
+          "scripts": [
+            {
+              "name": "storefront-c95299e5.js",
+              "network": 3399
+            }
+          ],
+          "tasks": []
+        },
+        {
+          "label": "batch",
+          "ms": 59.80000000074506,
+          "start": 148.5,
+          "finish": 208.30000000074506,
+          "transferred": 2135,
+          "scripts": [
+            {
+              "name": "batches-5433eaea.js",
+              "network": 1452
+            }
+          ],
+          "tasks": []
+        },
+        {
+          "label": "cart",
+          "ms": 58.5,
+          "start": 318.80000000074506,
+          "finish": 377.30000000074506,
+          "transferred": 7181,
+          "scripts": [
+            {
+              "name": "purchase-571b4282.js",
+              "network": 3388
+            },
+            {
+              "name": "caseplan-b4e10c99.js",
+              "network": 2247
+            }
+          ],
+          "tasks": []
+        },
+        {
+          "label": "quotation",
+          "ms": 28.899999998509884,
+          "start": 548.8000000007451,
+          "finish": 577.6999999992549,
+          "transferred": 866,
+          "scripts": [],
+          "tasks": []
+        },
+        {
+          "label": "commit",
+          "ms": 30.900000002235174,
+          "start": 649.8999999985099,
+          "finish": 680.8000000007451,
+          "transferred": 859,
+          "scripts": [],
+          "tasks": []
+        }
+      ],
+      "recovery": {
+        "path": "/api/order/req-196333fa-90f5-4e08-892f-1256ce87220d",
+        "modal": 213.80000000074506,
+        "original": "已确认 · order-1展馆自提 · 11月16日确认编号 req-01cfc775-c35a-45f9-b8c6-a0531e0a3e2c展品数量确认批次与箱内组成真空甜糯玉米6 盒corn-early × 6（11月19日到期）商品小计¥156.00发运费用¥0.00合计¥156.00下载供货确认清单（含箱规与逐批扣用）",
+        "recovered": "已确认 · order-2展馆自提 · 11月16日确认编号 req-196333fa-90f5-4e08-892f-1256ce87220d展品数量确认批次与箱内组成真空甜糯玉米6 盒corn-late × 6（11月24日到期）商品小计¥156.00发运费用¥0.00合计¥156.00下载供货确认清单（含箱规与逐批扣用）"
+      },
+      "api": [
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 669
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 239
+        },
+        {
+          "method": "GET",
+          "path": "/api/product/corn",
+          "status": 200,
+          "bytes": 383
+        },
+        {
+          "method": "GET",
+          "path": "/api/delivery",
+          "status": 200,
+          "bytes": 277
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 669
+        },
+        {
+          "method": "POST",
+          "path": "/api/quote",
+          "status": 200,
+          "bytes": 566
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 669
+        },
+        {
+          "method": "GET",
+          "path": "/api/product/corn",
+          "status": 200,
+          "bytes": 383
+        },
+        {
+          "method": "GET",
+          "path": "/api/delivery",
+          "status": 200,
+          "bytes": 277
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 669
+        },
+        {
+          "method": "POST",
+          "path": "/api/quote",
+          "status": 200,
+          "bytes": 566
+        },
+        {
+          "method": "POST",
+          "path": "/api/orders",
+          "status": 201,
+          "bytes": 559
+        },
+        {
+          "method": "POST",
+          "path": "/api/orders",
+          "status": 409,
+          "bytes": 662
+        },
+        {
+          "method": "POST",
+          "path": "/api/quote",
+          "status": 200,
+          "bytes": 564
+        },
+        {
+          "method": "POST",
+          "path": "/api/orders",
+          "status": 201,
+          "bytes": 558
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 669
+        },
+        {
+          "method": "GET",
+          "path": "/api/delivery",
+          "status": 200,
+          "bytes": 277
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 669
+        },
+        {
+          "method": "GET",
+          "path": "/api/order/req-196333fa-90f5-4e08-892f-1256ce87220d",
+          "status": 200,
+          "bytes": 541
+        },
+        {
+          "method": "GET",
+          "path": "/api/packing/req-196333fa-90f5-4e08-892f-1256ce87220d",
+          "status": 200,
+          "bytes": 469
+        }
+      ],
+      "flour": {
+        "workload": "desk",
+        "cards": 7,
+        "browser": "141.0.7390.37",
+        "caseEditMs": 76.69999999925494,
+        "packingCaseMs": 34.600000001490116,
+        "purchaseCaseSamples": [
+          71.1,
+          76.7
+        ],
+        "packingCaseSamples": [
+          34.6
+        ],
+        "viewerTransmission": {
+          "entry": {
+            "path": "/assets/storefront-c95299e5.js",
+            "name": "storefront-c95299e5.js",
+            "network": 3399,
+            "decoded": 10011,
+            "start": 28,
+            "duration": 34.899999998509884,
+            "feature": [
+              "cart.js",
+              "client.js",
+              "contract.js",
+              "storefront.js"
+            ]
+          },
+          "batchDetail": {
+            "chunk": {
+              "path": "/assets/batches-5433eaea.js",
+              "name": "batches-5433eaea.js",
+              "network": 1452,
+              "decoded": 3152,
+              "start": 149.69999999925494,
+              "duration": 24,
+              "feature": [
+                "batches.js"
+              ]
+            },
+            "api": {
+              "calls": 1,
+              "network": 1164,
+              "decoded": 864
+            },
+            "latencyMs": 56.100000001490116
+          },
+          "packingEditor": {
+            "chunk": {
+              "path": "/assets/packing-704e4051.js",
+              "name": "packing-704e4051.js",
+              "network": 2285,
+              "decoded": 5831,
+              "start": 246.39999999850988,
+              "duration": 27.900000002235174,
+              "feature": [
+                "packing.js"
+              ]
+            },
+            "sharedChunk": {
+              "path": "/assets/caseplan-b4e10c99.js",
+              "name": "caseplan-b4e10c99.js",
+              "network": 2247,
+              "decoded": 5664,
+              "start": 275,
+              "duration": 28.800000000745058,
+              "feature": [
+                "caseplan.js"
+              ]
+            },
+            "api": {
+              "calls": 2,
+              "network": 2419,
+              "decoded": 1819
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            }
+          },
+          "pickingDetail": {
+            "chunk": {
+              "path": "/assets/picking-0fe8c5b8.js",
+              "name": "picking-0fe8c5b8.js",
+              "network": 1059,
+              "decoded": 1572,
+              "start": 496.80000000074506,
+              "duration": 25.199999999254942,
+              "feature": [
+                "picking.js"
+              ]
+            }
+          },
+          "purchaseModal": {
+            "chunk": null,
+            "sharedChunk": {
+              "path": "/assets/caseplan-b4e10c99.js",
+              "name": "caseplan-b4e10c99.js",
+              "network": 2247,
+              "decoded": 5664,
+              "start": 275,
+              "duration": 28.800000000745058,
+              "feature": [
+                "caseplan.js"
+              ]
+            },
+            "catalogApi": {
+              "calls": 1,
+              "network": 1242,
+              "decoded": 942
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            },
+            "quoteApi": {
+              "calls": 2,
+              "network": 2419,
+              "decoded": 1819
+            },
+            "ordersApi": {
+              "calls": 0,
+              "network": 0,
+              "decoded": 0
+            },
+            "openMs": null
+          },
+          "packingDownload": {
+            "calls": 0,
+            "network": 0
+          }
+        },
+        "buyerTransmission": {
+          "entry": {
+            "path": "/assets/storefront-c95299e5.js",
+            "name": "storefront-c95299e5.js",
+            "network": 3399,
+            "decoded": 10011,
+            "start": 29.599999997764826,
+            "duration": 35.400000002235174,
+            "feature": [
+              "cart.js",
+              "client.js",
+              "contract.js",
+              "storefront.js"
+            ]
+          },
+          "batchDetail": {
+            "chunk": null,
+            "api": {
+              "calls": 0,
+              "network": 0,
+              "decoded": 0
+            },
+            "latencyMs": null
+          },
+          "packingEditor": {
+            "chunk": null,
+            "sharedChunk": {
+              "path": "/assets/caseplan-b4e10c99.js",
+              "name": "caseplan-b4e10c99.js",
+              "network": 2247,
+              "decoded": 5664,
+              "start": 223.09999999776483,
+              "duration": 27.199999999254942,
+              "feature": [
+                "caseplan.js"
+              ]
+            },
+            "api": {
+              "calls": 2,
+              "network": 2922,
+              "decoded": 2322
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            }
+          },
+          "pickingDetail": {
+            "chunk": null
+          },
+          "purchaseModal": {
+            "chunk": {
+              "path": "/assets/purchase-571b4282.js",
+              "name": "purchase-571b4282.js",
+              "network": 3388,
+              "decoded": 10895,
+              "start": 185.59999999776483,
+              "duration": 36.80000000074506,
+              "feature": [
+                "purchase.js"
+              ]
+            },
+            "sharedChunk": {
+              "path": "/assets/caseplan-b4e10c99.js",
+              "name": "caseplan-b4e10c99.js",
+              "network": 2247,
+              "decoded": 5664,
+              "start": 223.09999999776483,
+              "duration": 27.199999999254942,
+              "feature": [
+                "caseplan.js"
+              ]
+            },
+            "catalogApi": {
+              "calls": 2,
+              "network": 2484,
+              "decoded": 1884
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            },
+            "quoteApi": {
+              "calls": 2,
+              "network": 2922,
+              "decoded": 2322
+            },
+            "ordersApi": {
+              "calls": 2,
+              "network": 2247,
+              "decoded": 1647
+            },
+            "openMs": 74.09999999776483
+          },
+          "packingDownload": {
+            "calls": 0,
+            "network": 0
+          }
+        },
+        "catalogOnly": {
+          "paths": [
+            "/assets/store-1cf88e22bd8f11a9.css",
+            "/assets/storefront-c95299e5.js"
+          ],
+          "packingLoaded": false,
+          "pickingLoaded": false,
+          "productCalls": 0
+        },
+        "stock": [
+          [
+            "flour-whole",
+            0
+          ],
+          [
+            "flour-scatter-a",
+            0
+          ],
+          [
+            "flour-scatter-b",
+            0
+          ],
+          [
+            "flour-nomix",
+            7
+          ],
+          [
+            "flour-window",
+            6
+          ]
+        ],
+        "api": [
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 942
+          },
+          {
+            "method": "GET",
+            "path": "/api/product/flour",
+            "status": 200,
+            "bytes": 864
+          },
+          {
+            "method": "GET",
+            "path": "/api/delivery",
+            "status": 200,
+            "bytes": 277
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 1285
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 534
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 942
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 942
+          },
+          {
+            "method": "GET",
+            "path": "/api/delivery",
+            "status": 200,
+            "bytes": 277
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 942
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 1285
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 942
+          },
+          {
+            "method": "GET",
+            "path": "/api/delivery",
+            "status": 200,
+            "bytes": 277
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 942
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 642
+          },
+          {
+            "method": "POST",
+            "path": "/api/orders",
+            "status": 201,
+            "bytes": 620
+          },
+          {
+            "method": "POST",
+            "path": "/api/orders",
+            "status": 409,
+            "bytes": 632
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 1037
+          },
+          {
+            "method": "POST",
+            "path": "/api/orders",
+            "status": 201,
+            "bytes": 1015
+          },
+          {
+            "method": "GET",
+            "path": "/api/packing/req-64480d2d-7535-44f1-a27f-740edb2036ef",
+            "status": 200,
+            "bytes": 1223
+          }
+        ],
+        "evidence": {
+          "packingComposition": "箱规可履约河套雪麦面粉 · 整箱订购箱规 20 袋/箱 · 请求 3 箱 · 可履约 3 箱（同批 2 箱 · 拼箱 1 箱）箱号配箱方式售卖时限箱内批次与袋数1拼箱11月25日flour-scatter-a × 12 袋（11月25日到期）；flour-scatter-b × 8 袋（11月25日到期）2同批整箱12月3日flour-whole × 20 袋（12月3日到期）3同批整箱12月3日flour-whole × 20 袋（12月3日到期）真实扣用：flour-scatter-a × 12 袋，flour-scatter-b × 8 袋，flour-whole × 40 袋查看拣货明细商品小计发运费用合计¥948.00¥0.00¥948.00",
+          "overflow": "当前箱规暂无法履约河套雪麦面粉：符合发运日及保质期的库存不足最多可成 3 箱（同批 2 · 拼箱 1）商品小计发运费用合计¥0.00¥0.00¥0.00",
+          "changeNotice": "报价条件已变化，请重新核算：· 河套雪麦面粉（箱）：原报价 3 箱，批次变化后仅可成 2 箱，需调整箱数或规格",
+          "receipt": "已确认 · order-2展馆自提 · 11月16日确认编号 req-64480d2d-7535-44f1-a27f-740edb2036ef展品数量确认批次与箱内组成河套雪麦面粉2 箱（箱规 20 袋/箱）箱规 20 袋/箱 · 请求 2 箱 · 可履约 2 箱（同批 2 箱 · 拼箱 0 箱）箱号配箱方式售卖时限箱内批次与袋数1同批整箱12月3日flour-whole × 20 袋（12月3日到期）2同批整箱12月3日flour-whole × 20 袋（12月3日到期）真实扣用：flour-whole × 40 袋查看拣货明细商品小计¥632.00发运费用¥0.00合计¥632.00下载供货确认清单（含箱规与逐批扣用）",
+          "csvHasCaseSpec": true
+        },
+        "observed": "同批整箱、拼箱与无法成箱库存均可见；另一买手先取零散袋后旧箱报价 409，重报 2 箱同批并确认下载，袋数无重复扣用"
+      },
+      "observed": "公开目录、旧报价409、晚批次重新确认与找回单据均正确；面粉箱袋拼箱场景与实测传输齐备"
+    },
+    {
+      "workload": "slow-mobile",
+      "cards": 106,
+      "mode": "split",
+      "browser": "141.0.7390.37",
+      "commitMs": 831.0541250000024,
+      "metrics": {
+        "firstViewMs": 638.3000000007451,
+        "navigation": 1558,
+        "firstViewBytes": 20452,
+        "startupJavaScript": [
+          "storefront-c95299e5.js"
+        ],
+        "assetRequests": [
+          {
+            "path": "/assets/store-1cf88e22bd8f11a9.css",
+            "start": 151.09999999776483,
+            "duration": 164.5,
+            "network": 1745,
+            "encoded": 1445,
+            "decoded": 4887
+          },
+          {
+            "path": "/assets/storefront-c95299e5.js",
+            "start": 152.30000000074506,
+            "duration": 195,
+            "network": 3399,
+            "encoded": 3099,
+            "decoded": 10011
+          },
+          {
+            "path": "/assets/batches-5433eaea.js",
+            "start": 704.8999999985099,
+            "duration": 135.5,
+            "network": 1452,
+            "encoded": 1152,
+            "decoded": 3152
+          },
+          {
+            "path": "/assets/purchase-571b4282.js",
+            "start": 1101.0999999977648,
+            "duration": 159.80000000074506,
+            "network": 3388,
+            "encoded": 3088,
+            "decoded": 10895
+          },
+          {
+            "path": "/assets/caseplan-b4e10c99.js",
+            "start": 1262.5999999977648,
+            "duration": 148.60000000149012,
+            "network": 2247,
+            "encoded": 1947,
+            "decoded": 5664
+          }
+        ],
+        "detailLatency": 290.4000000022352,
+        "quoteReady": 316.0999999977648,
+        "longTasks": [],
+        "blocking": 0
+      },
+      "phases": [
+        {
+          "label": "catalogue",
+          "ms": 638.3000000007451,
+          "start": 0,
+          "finish": 638.3000000007451,
+          "transferred": 18894,
+          "scripts": [
+            {
+              "name": "storefront-c95299e5.js",
+              "network": 3399
+            }
+          ],
+          "tasks": []
+        },
+        {
+          "label": "batch",
+          "ms": 290.4000000022352,
+          "start": 704.0999999977648,
+          "finish": 994.5,
+          "transferred": 2135,
+          "scripts": [
+            {
+              "name": "batches-5433eaea.js",
+              "network": 1452
+            }
+          ],
+          "tasks": []
+        },
+        {
+          "label": "cart",
+          "ms": 316.0999999977648,
+          "start": 1100.5,
+          "finish": 1416.5999999977648,
+          "transferred": 5635,
+          "scripts": [
+            {
+              "name": "purchase-571b4282.js",
+              "network": 3388
+            },
+            {
+              "name": "caseplan-b4e10c99.js",
+              "network": 2247
+            }
+          ],
+          "tasks": []
+        },
+        {
+          "label": "quotation",
+          "ms": 166.69999999925494,
+          "start": 1969.199999999255,
+          "finish": 2135.89999999851,
+          "transferred": 866,
+          "scripts": [],
+          "tasks": []
+        },
+        {
+          "label": "commit",
+          "ms": 145.5,
+          "start": 2184.5,
+          "finish": 2330,
+          "transferred": 859,
+          "scripts": [],
+          "tasks": []
+        }
+      ],
+      "recovery": {
+        "path": "/api/order/req-50290580-4b80-4730-8ff6-0275b97e5e28",
+        "modal": 983.6999999992549,
+        "original": "已确认 · order-1展馆自提 · 11月16日确认编号 req-71331ae4-98f5-4ee3-9be3-591585b1b220展品数量确认批次与箱内组成真空甜糯玉米6 盒corn-early × 6（11月19日到期）商品小计¥156.00发运费用¥0.00合计¥156.00下载供货确认清单（含箱规与逐批扣用）",
+        "recovered": "已确认 · order-2展馆自提 · 11月16日确认编号 req-50290580-4b80-4730-8ff6-0275b97e5e28展品数量确认批次与箱内组成真空甜糯玉米6 盒corn-late × 6（11月24日到期）商品小计¥156.00发运费用¥0.00合计¥156.00下载供货确认清单（含箱规与逐批扣用）"
+      },
+      "api": [
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 13150
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 4457
+        },
+        {
+          "method": "GET",
+          "path": "/api/product/corn",
+          "status": 200,
+          "bytes": 383
+        },
+        {
+          "method": "GET",
+          "path": "/api/delivery",
+          "status": 200,
+          "bytes": 277
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 13150
+        },
+        {
+          "method": "POST",
+          "path": "/api/quote",
+          "status": 200,
+          "bytes": 566
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 13150
+        },
+        {
+          "method": "GET",
+          "path": "/api/product/corn",
+          "status": 200,
+          "bytes": 383
+        },
+        {
+          "method": "GET",
+          "path": "/api/delivery",
+          "status": 200,
+          "bytes": 277
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 13150
+        },
+        {
+          "method": "POST",
+          "path": "/api/quote",
+          "status": 200,
+          "bytes": 566
+        },
+        {
+          "method": "POST",
+          "path": "/api/orders",
+          "status": 201,
+          "bytes": 559
+        },
+        {
+          "method": "POST",
+          "path": "/api/orders",
+          "status": 409,
+          "bytes": 662
+        },
+        {
+          "method": "POST",
+          "path": "/api/quote",
+          "status": 200,
+          "bytes": 564
+        },
+        {
+          "method": "POST",
+          "path": "/api/orders",
+          "status": 201,
+          "bytes": 558
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 13150
+        },
+        {
+          "method": "GET",
+          "path": "/api/delivery",
+          "status": 200,
+          "bytes": 277
+        },
+        {
+          "method": "GET",
+          "path": "/api/catalog",
+          "status": 200,
+          "bytes": 13150
+        },
+        {
+          "method": "GET",
+          "path": "/api/order/req-50290580-4b80-4730-8ff6-0275b97e5e28",
+          "status": 200,
+          "bytes": 541
+        },
+        {
+          "method": "GET",
+          "path": "/api/packing/req-50290580-4b80-4730-8ff6-0275b97e5e28",
+          "status": 200,
+          "bytes": 469
+        }
+      ],
+      "flour": {
+        "workload": "slow-mobile",
+        "cards": 107,
+        "browser": "141.0.7390.37",
+        "caseEditMs": 195,
+        "packingCaseMs": 191,
+        "purchaseCaseSamples": [
+          219,
+          195
+        ],
+        "packingCaseSamples": [
+          191
+        ],
+        "viewerTransmission": {
+          "entry": {
+            "path": "/assets/storefront-c95299e5.js",
+            "name": "storefront-c95299e5.js",
+            "network": 3399,
+            "decoded": 10011,
+            "start": 151.40000000223517,
+            "duration": 193.59999999776483,
+            "feature": [
+              "cart.js",
+              "client.js",
+              "contract.js",
+              "storefront.js"
+            ]
+          },
+          "batchDetail": {
+            "chunk": {
+              "path": "/assets/batches-5433eaea.js",
+              "name": "batches-5433eaea.js",
+              "network": 1452,
+              "decoded": 3152,
+              "start": 729.8000000007451,
+              "duration": 141.40000000223517,
+              "feature": [
+                "batches.js"
+              ]
+            },
+            "api": {
+              "calls": 1,
+              "network": 1164,
+              "decoded": 864
+            },
+            "latencyMs": 298.30000000074506
+          },
+          "packingEditor": {
+            "chunk": {
+              "path": "/assets/packing-704e4051.js",
+              "name": "packing-704e4051.js",
+              "network": 2285,
+              "decoded": 5831,
+              "start": 1074,
+              "duration": 140.90000000223517,
+              "feature": [
+                "packing.js"
+              ]
+            },
+            "sharedChunk": {
+              "path": "/assets/caseplan-b4e10c99.js",
+              "name": "caseplan-b4e10c99.js",
+              "network": 2247,
+              "decoded": 5664,
+              "start": 1216.1000000014901,
+              "duration": 149.5,
+              "feature": [
+                "caseplan.js"
+              ]
+            },
+            "api": {
+              "calls": 2,
+              "network": 2419,
+              "decoded": 1819
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            }
+          },
+          "pickingDetail": {
+            "chunk": {
+              "path": "/assets/picking-0fe8c5b8.js",
+              "name": "picking-0fe8c5b8.js",
+              "network": 1059,
+              "decoded": 1572,
+              "start": 2177,
+              "duration": 133.40000000223517,
+              "feature": [
+                "picking.js"
+              ]
+            }
+          },
+          "purchaseModal": {
+            "chunk": null,
+            "sharedChunk": {
+              "path": "/assets/caseplan-b4e10c99.js",
+              "name": "caseplan-b4e10c99.js",
+              "network": 2247,
+              "decoded": 5664,
+              "start": 1216.1000000014901,
+              "duration": 149.5,
+              "feature": [
+                "caseplan.js"
+              ]
+            },
+            "catalogApi": {
+              "calls": 1,
+              "network": 13723,
+              "decoded": 13423
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            },
+            "quoteApi": {
+              "calls": 2,
+              "network": 2419,
+              "decoded": 1819
+            },
+            "ordersApi": {
+              "calls": 0,
+              "network": 0,
+              "decoded": 0
+            },
+            "openMs": null
+          },
+          "packingDownload": {
+            "calls": 0,
+            "network": 0
+          }
+        },
+        "buyerTransmission": {
+          "entry": {
+            "path": "/assets/storefront-c95299e5.js",
+            "name": "storefront-c95299e5.js",
+            "network": 3399,
+            "decoded": 10011,
+            "start": 149.39999999850988,
+            "duration": 193.10000000149012,
+            "feature": [
+              "cart.js",
+              "client.js",
+              "contract.js",
+              "storefront.js"
+            ]
+          },
+          "batchDetail": {
+            "chunk": null,
+            "api": {
+              "calls": 0,
+              "network": 0,
+              "decoded": 0
+            },
+            "latencyMs": null
+          },
+          "packingEditor": {
+            "chunk": null,
+            "sharedChunk": {
+              "path": "/assets/caseplan-b4e10c99.js",
+              "name": "caseplan-b4e10c99.js",
+              "network": 2247,
+              "decoded": 5664,
+              "start": 929.3999999985099,
+              "duration": 149.10000000149012,
+              "feature": [
+                "caseplan.js"
+              ]
+            },
+            "api": {
+              "calls": 2,
+              "network": 2922,
+              "decoded": 2322
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            }
+          },
+          "pickingDetail": {
+            "chunk": null
+          },
+          "purchaseModal": {
+            "chunk": {
+              "path": "/assets/purchase-571b4282.js",
+              "name": "purchase-571b4282.js",
+              "network": 3388,
+              "decoded": 10895,
+              "start": 770.2999999970198,
+              "duration": 157.40000000223517,
+              "feature": [
+                "purchase.js"
+              ]
+            },
+            "sharedChunk": {
+              "path": "/assets/caseplan-b4e10c99.js",
+              "name": "caseplan-b4e10c99.js",
+              "network": 2247,
+              "decoded": 5664,
+              "start": 929.3999999985099,
+              "duration": 149.10000000149012,
+              "feature": [
+                "caseplan.js"
+              ]
+            },
+            "catalogApi": {
+              "calls": 2,
+              "network": 27446,
+              "decoded": 26846
+            },
+            "deliveryApi": {
+              "calls": 1,
+              "network": 577,
+              "decoded": 277
+            },
+            "quoteApi": {
+              "calls": 2,
+              "network": 2922,
+              "decoded": 2322
+            },
+            "ordersApi": {
+              "calls": 2,
+              "network": 2247,
+              "decoded": 1647
+            },
+            "openMs": 332.3999999985099
+          },
+          "packingDownload": {
+            "calls": 0,
+            "network": 0
+          }
+        },
+        "catalogOnly": {
+          "paths": [
+            "/assets/store-1cf88e22bd8f11a9.css",
+            "/assets/storefront-c95299e5.js"
+          ],
+          "packingLoaded": false,
+          "pickingLoaded": false,
+          "productCalls": 0
+        },
+        "stock": [
+          [
+            "flour-whole",
+            0
+          ],
+          [
+            "flour-scatter-a",
+            0
+          ],
+          [
+            "flour-scatter-b",
+            0
+          ],
+          [
+            "flour-nomix",
+            7
+          ],
+          [
+            "flour-window",
+            6
+          ]
+        ],
+        "api": [
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 13423
+          },
+          {
+            "method": "GET",
+            "path": "/api/product/flour",
+            "status": 200,
+            "bytes": 864
+          },
+          {
+            "method": "GET",
+            "path": "/api/delivery",
+            "status": 200,
+            "bytes": 277
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 1285
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 534
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 13423
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 13423
+          },
+          {
+            "method": "GET",
+            "path": "/api/delivery",
+            "status": 200,
+            "bytes": 277
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 13423
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 1285
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 13423
+          },
+          {
+            "method": "GET",
+            "path": "/api/delivery",
+            "status": 200,
+            "bytes": 277
+          },
+          {
+            "method": "GET",
+            "path": "/api/catalog",
+            "status": 200,
+            "bytes": 13423
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 642
+          },
+          {
+            "method": "POST",
+            "path": "/api/orders",
+            "status": 201,
+            "bytes": 620
+          },
+          {
+            "method": "POST",
+            "path": "/api/orders",
+            "status": 409,
+            "bytes": 632
+          },
+          {
+            "method": "POST",
+            "path": "/api/quote",
+            "status": 200,
+            "bytes": 1037
+          },
+          {
+            "method": "POST",
+            "path": "/api/orders",
+            "status": 201,
+            "bytes": 1015
+          },
+          {
+            "method": "GET",
+            "path": "/api/packing/req-c0b73e99-2a2b-4fe2-a9b8-43d3a658856e",
+            "status": 200,
+            "bytes": 1223
+          }
+        ],
+        "evidence": {
+          "packingComposition": "箱规可履约河套雪麦面粉 · 整箱订购箱规 20 袋/箱 · 请求 3 箱 · 可履约 3 箱（同批 2 箱 · 拼箱 1 箱）箱号配箱方式售卖时限箱内批次与袋数1拼箱11月25日flour-scatter-a × 12 袋（11月25日到期）；flour-scatter-b × 8 袋（11月25日到期）2同批整箱12月3日flour-whole × 20 袋（12月3日到期）3同批整箱12月3日flour-whole × 20 袋（12月3日到期）真实扣用：flour-scatter-a × 12 袋，flour-scatter-b × 8 袋，flour-whole × 40 袋查看拣货明细商品小计发运费用合计¥948.00¥0.00¥948.00",
+          "overflow": "当前箱规暂无法履约河套雪麦面粉：符合发运日及保质期的库存不足最多可成 3 箱（同批 2 · 拼箱 1）商品小计发运费用合计¥0.00¥0.00¥0.00",
+          "changeNotice": "报价条件已变化，请重新核算：· 河套雪麦面粉（箱）：原报价 3 箱，批次变化后仅可成 2 箱，需调整箱数或规格",
+          "receipt": "已确认 · order-2展馆自提 · 11月16日确认编号 req-c0b73e99-2a2b-4fe2-a9b8-43d3a658856e展品数量确认批次与箱内组成河套雪麦面粉2 箱（箱规 20 袋/箱）箱规 20 袋/箱 · 请求 2 箱 · 可履约 2 箱（同批 2 箱 · 拼箱 0 箱）箱号配箱方式售卖时限箱内批次与袋数1同批整箱12月3日flour-whole × 20 袋（12月3日到期）2同批整箱12月3日flour-whole × 20 袋（12月3日到期）真实扣用：flour-whole × 40 袋查看拣货明细商品小计¥632.00发运费用¥0.00合计¥632.00下载供货确认清单（含箱规与逐批扣用）",
+          "csvHasCaseSpec": true
+        },
+        "observed": "同批整箱、拼箱与无法成箱库存均可见；另一买手先取零散袋后旧箱报价 409，重报 2 箱同批并确认下载，袋数无重复扣用"
+      },
+      "observed": "公开目录、旧报价409、晚批次重新确认与找回单据均正确；面粉箱袋拼箱场景与实测传输齐备"
+    }
+  ],
+  "comparisons": [
+    {
+      "workload": "desk",
+      "traffic": {
+        "GET /api/catalog 200": {
+          "calls": 7,
+          "bytes": 4253
+        },
+        "GET /api/delivery 200": {
+          "calls": 3,
+          "bytes": 831
+        },
+        "GET /api/order/<key> 200": {
+          "calls": 1,
+          "bytes": 541
+        },
+        "GET /api/packing/<key> 200": {
+          "calls": 1,
+          "bytes": 469
+        },
+        "GET /api/product/corn 200": {
+          "calls": 2,
+          "bytes": 766
+        },
+        "POST /api/orders 201": {
+          "calls": 2,
+          "bytes": 1117
+        },
+        "POST /api/orders 409": {
+          "calls": 1,
+          "bytes": 662
+        },
+        "POST /api/quote 200": {
+          "calls": 3,
+          "bytes": 1696
+        }
+      },
+      "flourTraffic": {
+        "GET /api/catalog 200": {
+          "calls": 6,
+          "bytes": 5652
+        },
+        "GET /api/delivery 200": {
+          "calls": 3,
+          "bytes": 831
+        },
+        "GET /api/packing/<key> 200": {
+          "calls": 1,
+          "bytes": 1223
+        },
+        "GET /api/product/flour 200": {
+          "calls": 1,
+          "bytes": 864
+        },
+        "POST /api/orders 201": {
+          "calls": 2,
+          "bytes": 1635
+        },
+        "POST /api/orders 409": {
+          "calls": 1,
+          "bytes": 632
+        },
+        "POST /api/quote 200": {
+          "calls": 5,
+          "bytes": 4783
+        }
+      },
+      "savedBytes": 6185,
+      "browseDifference": 3.4999999962747097,
+      "detailDifference": 29.900000002235174,
+      "cartDifference": 57.19999999925494,
+      "commitDifference": 30.371875000000045,
+      "workDifference": 0
+    },
+    {
+      "workload": "slow-mobile",
+      "traffic": {
+        "GET /api/catalog 200": {
+          "calls": 7,
+          "bytes": 83357
+        },
+        "GET /api/delivery 200": {
+          "calls": 3,
+          "bytes": 831
+        },
+        "GET /api/order/<key> 200": {
+          "calls": 1,
+          "bytes": 541
+        },
+        "GET /api/packing/<key> 200": {
+          "calls": 1,
+          "bytes": 469
+        },
+        "GET /api/product/corn 200": {
+          "calls": 2,
+          "bytes": 766
+        },
+        "POST /api/orders 201": {
+          "calls": 2,
+          "bytes": 1117
+        },
+        "POST /api/orders 409": {
+          "calls": 1,
+          "bytes": 662
+        },
+        "POST /api/quote 200": {
+          "calls": 3,
+          "bytes": 1696
+        }
+      },
+      "flourTraffic": {
+        "GET /api/catalog 200": {
+          "calls": 6,
+          "bytes": 80538
+        },
+        "GET /api/delivery 200": {
+          "calls": 3,
+          "bytes": 831
+        },
+        "GET /api/packing/<key> 200": {
+          "calls": 1,
+          "bytes": 1223
+        },
+        "GET /api/product/flour 200": {
+          "calls": 1,
+          "bytes": 864
+        },
+        "POST /api/orders 201": {
+          "calls": 2,
+          "bytes": 1635
+        },
+        "POST /api/orders 409": {
+          "calls": 1,
+          "bytes": 632
+        },
+        "POST /api/quote 200": {
+          "calls": 5,
+          "bytes": 4783
+        }
+      },
+      "savedBytes": 6185,
+      "browseDifference": -43.899999998509884,
+      "detailDifference": 133,
+      "cartDifference": 310,
+      "commitDifference": -63.94558299999699,
+      "workDifference": 0
+    }
+  ]
+}

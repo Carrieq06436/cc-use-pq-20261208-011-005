@@ -65,6 +65,44 @@ th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--edge); o
 td input { width: 76px; }
 .totals { display: grid; grid-template-columns: 1fr auto; gap: 4px; }
 dd { text-align: right; }
+.spec-hint { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 10px; }
+.spec-chip {
+  display: inline-block; font-size: .78rem; font-weight: 620; color: var(--green);
+  background: #eef2e2; border: 1px solid #c8d2bc; border-radius: 999px; padding: 2px 10px;
+}
+.spec-summary { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 10px; }
+.unit-label { display: inline-block; margin-right: 8px; font-weight: 650; }
+td select[data-spec] { min-height: 36px; padding: 4px 8px; margin-top: 6px; width: auto; font-size: .85rem; }
+.case-block {
+  border: 1px solid #cdd6bd; border-left: 4px solid var(--green);
+  border-radius: 8px; background: #f6f8ee; padding: 8px 10px; margin: 4px 0;
+}
+.case-block table { margin: 6px 0; font-size: .82rem; }
+.case-summary { font-weight: 650; margin-bottom: 4px; }
+.case-summary strong { color: var(--green); font-size: 1.05em; }
+.deduction-line { font-size: .84rem; color: #45452a; margin: 4px 0; }
+.picking-action { margin-top: 6px; }
+.link-button {
+  min-height: 34px; padding: 4px 12px; font-size: .84rem;
+  background: #fffdf6; color: var(--green); border-color: var(--green);
+}
+.picking-host { margin-top: 8px; }
+#picking-detail h4, .packing-title { margin: 6px 0; color: var(--green); }
+.picking-note { font-size: .84rem; color: #45452a; }
+.packing-rule { font-size: .86rem; color: #4a4d3c; background: #f1f3e6; border-radius: 6px; padding: 8px 10px; }
+#packing-editor label { margin: 8px 0; }
+#packing-editor input[type=number] { width: 130px; }
+#packing-editor #packing-destination, #packing-editor #packing-day { width: 100%; }
+#packing-result { margin-top: 10px; }
+.packing-entry { margin-top: 10px; }
+#change-notice {
+  border: 1px solid #d9b36a; border-left: 4px solid #b07a1e;
+  background: #fdf3e0; border-radius: 8px; padding: 10px 12px; margin: 10px 0;
+}
+#change-notice[data-kind="composition"] { border-color: #c98f4b; border-left-color: #c26a1f; background: #fdeedd; }
+.change-title { font-weight: 700; margin-bottom: 4px; }
+.change-message { font-size: .86rem; margin: 2px 0; }
+.issue-text { color: #9a3b22; font-weight: 620; }
 @media (max-width:520px) {
   main { padding: 13px; }
   .hero { padding: 16px; gap: 12px; }

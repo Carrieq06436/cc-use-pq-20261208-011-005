@@ -1,0 +1,107 @@
+{
+  "entry": "storefront-c95299e5.js",
+  "style": "store-1cf88e22bd8f11a9.css",
+  "id": "36d7a0a68f8c71136442728fd9d76357fba5c8c99e3e192a9725b80188366a09",
+  "mode": "split",
+  "assets": {
+    "store-1cf88e22bd8f11a9.css": {
+      "bytes": 4887,
+      "gzip": 1734,
+      "brotli": 1445,
+      "type": "text/css; charset=utf-8"
+    },
+    "storefront-c95299e5.js": {
+      "bytes": 10011,
+      "gzip": 3729,
+      "brotli": 3099,
+      "type": "text/javascript; charset=utf-8",
+      "imports": [],
+      "dynamic": [
+        "batches-5433eaea.js",
+        "purchase-571b4282.js"
+      ],
+      "feature": [
+        "cart.js",
+        "client.js",
+        "contract.js",
+        "storefront.js"
+      ]
+    },
+    "batches-5433eaea.js": {
+      "bytes": 3152,
+      "gzip": 1421,
+      "brotli": 1152,
+      "type": "text/javascript; charset=utf-8",
+      "imports": [
+        "storefront-c95299e5.js"
+      ],
+      "dynamic": [
+        "packing-704e4051.js"
+      ],
+      "feature": [
+        "batches.js"
+      ]
+    },
+    "purchase-571b4282.js": {
+      "bytes": 10895,
+      "gzip": 3787,
+      "brotli": 3088,
+      "type": "text/javascript; charset=utf-8",
+      "imports": [
+        "storefront-c95299e5.js",
+        "caseplan-b4e10c99.js"
+      ],
+      "dynamic": [],
+      "feature": [
+        "purchase.js"
+      ]
+    },
+    "packing-704e4051.js": {
+      "bytes": 5831,
+      "gzip": 2478,
+      "brotli": 1985,
+      "type": "text/javascript; charset=utf-8",
+      "imports": [
+        "storefront-c95299e5.js",
+        "caseplan-b4e10c99.js"
+      ],
+      "dynamic": [],
+      "feature": [
+        "packing.js"
+      ]
+    },
+    "caseplan-b4e10c99.js": {
+      "bytes": 5664,
+      "gzip": 2365,
+      "brotli": 1947,
+      "type": "text/javascript; charset=utf-8",
+      "imports": [
+        "storefront-c95299e5.js"
+      ],
+      "dynamic": [
+        "picking-0fe8c5b8.js"
+      ],
+      "feature": [
+        "caseplan.js"
+      ]
+    },
+    "picking-0fe8c5b8.js": {
+      "bytes": 1572,
+      "gzip": 979,
+      "brotli": 759,
+      "type": "text/javascript; charset=utf-8",
+      "imports": [
+        "storefront-c95299e5.js"
+      ],
+      "dynamic": [],
+      "feature": [
+        "picking.js"
+      ]
+    }
+  },
+  "initial": [
+    "storefront-c95299e5.js"
+  ],
+  "initialGzip": 3729,
+  "featureGzip": 14759
+}

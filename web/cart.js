@@ -6,10 +6,18 @@ function restore(storage) {
     if (!Array.isArray(list)) return [];
     return list.filter(row => row && typeof row.name === 'string' && typeof row.unit === 'string' &&
       typeof row.sku === 'string' && /^[a-z][a-z0-9-]{0,47}$/.test(row.sku) &&
-      Number.isInteger(row.quantity) && row.quantity >= 1 && row.quantity <= 300).slice(0,12);
+      (row.spec === undefined || row.spec === null ||
+        (typeof row.spec === 'string' && /^[a-z][a-z0-9-]{0,31}$/.test(row.spec))) &&
+      Number.isInteger(row.quantity) && row.quantity >= 1 && row.quantity <= 300).slice(0,12)
+      .map(row => ({...row,spec:row.spec ?? null}));
   } catch {
     return [];
   }
+}
+
+function defaultSpec(item) {
+  const specs = Array.isArray(item.specs) ? item.specs : [];
+  return specs[0] ?? null;
 }
 
 export function createCart(storage) {
@@ -35,11 +43,18 @@ export function createCart(storage) {
     quantity(sku) {
       return rows.get(sku)?.quantity ?? 0;
     },
+    spec(sku) {
+      return rows.get(sku)?.spec ?? null;
+    },
     add(item) {
       if (rows.size === 12 && !rows.has(item.sku)) return false;
-      const {sku,name,unit,min} = item;
-      const quantity = Math.min(300,rows.has(sku) ? rows.get(sku).quantity+1 : min);
-      write(new Map(rows).set(sku,{sku,name,unit,quantity}));
+      const previous = rows.get(item.sku);
+      const specDef = defaultSpec(item);
+      const spec = previous?.spec ?? specDef?.id ?? null;
+      const unit = previous?.unit ?? specDef?.unit ?? item.unit;
+      const baseQuantity = specDef?.min ?? item.min;
+      const quantity = Math.min(300,previous ? previous.quantity+1 : baseQuantity);
+      write(new Map(rows).set(item.sku,{sku:item.sku,name:item.name,unit,quantity,spec}));
       return true;
     },
     set(sku,quantity) {
@@ -48,6 +63,12 @@ export function createCart(storage) {
       if (quantity === 0) next.delete(sku);
       else next.set(sku,{...next.get(sku),quantity});
       write(next);
+      return true;
+    },
+    setSpec(sku,spec,unit) {
+      const current = rows.get(sku);
+      if (!current || typeof spec !== 'string' || !unit) return false;
+      write(new Map(rows).set(sku,{...current,spec,unit}));
       return true;
     },
     subscribe(listener) {
